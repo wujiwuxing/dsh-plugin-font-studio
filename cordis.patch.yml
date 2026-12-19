@@ -1,0 +1,19 @@
+# dsh-plugin-font-studio — bundle patch.
+#
+# This is the `dsh.bundle.patch` layer declared in package.json. Installing the
+# package as a bundle (`dsh plugin --profile <name> add <spec>`, or the plugin
+# manager's install action) appends it to `dsh.profile.bundles`, and the profile
+# boot merges this single `insert` row into the composition tree:
+#
+#   - `id`   the row identifier; must stay globally unique across the whole
+#            profile (a duplicate id fails the loader loudly).
+#   - `name` the package name, resolved next to the profile (i.e.
+#            `<profile>/node_modules/dsh-plugin-font-studio`). It loads
+#            `index.js` as the host half; the `dsh.client` manifest in
+#            package.json is what makes the web app also load `./client.js` as
+#            the browser half.
+#
+# The host half owns exactly one read-only route, `GET /font-studio/fonts`.
+- insert:
+    - id: font-studio
+      name: 'dsh-plugin-font-studio'

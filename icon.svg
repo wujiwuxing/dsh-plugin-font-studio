@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none" role="img" aria-label="Font Studio">
+  <rect x="0.5" y="0.5" width="35" height="35" rx="9" fill="#000000" fill-opacity="0.06"/>
+  <rect x="0.5" y="0.5" width="35" height="35" rx="9" stroke="#000000" stroke-opacity="0.14"/>
+  <path d="M8.5 27.5 12.2 13.2a1.1 1.1 0 0 1 2.1 0l3.7 14.3" stroke="#2B2B2B" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M9.9 22.6h6.2" stroke="#2B2B2B" stroke-width="2.1" stroke-linecap="round"/>
+  <circle cx="24.4" cy="22.6" r="3.6" stroke="#2B2B2B" stroke-width="2" />
+  <path d="M28 16.6v10.9" stroke="#2B2B2B" stroke-width="2" stroke-linecap="round"/>
+  <path d="M6.2 30.6h23.6" stroke="#2B2B2B" stroke-opacity="0.35" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="1.6 2.2"/>
+</svg>

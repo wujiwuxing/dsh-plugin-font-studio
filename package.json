@@ -1,0 +1,76 @@
+{
+  "name": "dsh-plugin-font-studio",
+  "version": "1.1.1",
+  "private": true,
+  "author": "无纪",
+  "description": "Typography studio for DeepSeek Harness: choose body, code and terminal font families and sizes, set five text-colour roles manually or with Monet-style colours sampled from the current wallpaper, preview live, and reset to defaults.",
+  "type": "module",
+  "main": "index.js",
+  "icon": "./icon.svg",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wujiwuxing/dsh-plugin-font-studio.git"
+  },
+  "homepage": "https://github.com/wujiwuxing/dsh-plugin-font-studio#readme",
+  "bugs": {
+    "url": "https://github.com/wujiwuxing/dsh-plugin-font-studio/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale/",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "dsh",
+    "deepseek-harness",
+    "font",
+    "fonts",
+    "typography",
+    "font-family",
+    "font-size",
+    "theme",
+    "color",
+    "colors",
+    "monet",
+    "wallpaper",
+    "text-color"
+  ],
+  "license": "MIT",
+  "engines": {
+    "dsh": ">=0.2.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-host-webserver": ">=0.1.5-rc.1"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-host-webserver": {
+      "optional": true
+    }
+  }
+}

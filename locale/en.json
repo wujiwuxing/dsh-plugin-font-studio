@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Font Studio",
+    "description": "Set the font family and size for body text, code and the terminal, and tune five text-colour roles — manually or with Monet-style colours sampled from the current wallpaper (six schemes). Open it from the account menu → Settings → Font Studio in the left navigation. Font names are read from the operating system font list by a local plugin route only, and text colours are saved locally in ~/.dsh-font-studio/state.json — nothing is sent over the network. Font settings are written to the DSH theme configuration, so they survive disabling or removing this plugin; only this plugin's panel disappears."
+  }
+}
